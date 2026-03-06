@@ -1,15 +1,4 @@
 <!DOCTYPE html>
-<html lang="en">
-
-  <head>
-    <meta charset="UTF-8">
-    <title>Projeto 1 - App de catálogo de Decoração</title>
-    
-
-  </head>
-    
-  <body>
-  <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -23,7 +12,7 @@
   --pink:#EC4899;--bar-bg:#1E293B;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--white);font-size:13px;line-height:1.5;overflow-x:hidden;}
+body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--white);font-size:14px;line-height:1.55;overflow-x:hidden;}
 .hero{position:relative;width:100%;min-height:340px;overflow:hidden;background:linear-gradient(135deg,#0B1120 0%,#0f172a 40%,#1a1040 100%);}
 .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,212,255,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,0.04) 1px,transparent 1px);background-size:40px 40px;animation:gm 20s linear infinite;}
 @keyframes gm{0%{transform:translate(0,0)}100%{transform:translate(40px,40px)}}
@@ -35,11 +24,11 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
 .hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(0,212,255,.15);border:1px solid rgba(0,212,255,.3);color:var(--cyan);font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:6px 14px;border-radius:20px;margin-bottom:20px;width:fit-content;}
 .hero-t{font-family:'Space Grotesk',sans-serif;font-size:46px;font-weight:700;line-height:1.05;color:white;letter-spacing:-1.5px;}
 .hero-t span{background:linear-gradient(135deg,var(--cyan),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent;display:block;}
-.hero-sub{color:var(--mid);font-size:14px;margin-top:10px;max-width:620px;line-height:1.6;}
+.hero-sub{color:var(--mid);font-size:15px;margin-top:10px;max-width:620px;line-height:1.6;}
 .strip{display:flex;background:#0f172a;border-top:1px solid rgba(0,212,255,.1);}
 .strip-i{flex:1;padding:16px 20px;border-right:1px solid rgba(255,255,255,.05);text-align:center;}
 .strip-i:last-child{border-right:none;}
-.strip-v{font-family:'Bebas Neue',sans-serif;font-size:26px;line-height:1;}
+.strip-v{font-family:'Bebas Neue',sans-serif;font-size:28px;line-height:1;}
 .strip-v.c{color:var(--cyan);text-shadow:0 0 14px rgba(0,212,255,.6);}
 .strip-v.g{color:var(--green);text-shadow:0 0 14px rgba(16,185,129,.6);}
 .strip-v.p{color:var(--purple);text-shadow:0 0 14px rgba(139,92,246,.6);}
@@ -55,10 +44,10 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
 .mega-badge.g{background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.3);color:var(--green);}
 .mega-badge.p{background:rgba(139,92,246,.12);border:1px solid rgba(139,92,246,.3);color:var(--purple);}
 .mega-badge.o{background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.3);color:var(--orange);}
-.mega-title{font-family:'Bebas Neue',sans-serif;font-size:32px;letter-spacing:1.5px;position:relative;}
+.mega-title{font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:1.5px;position:relative;}
 .mega-title.c{color:var(--cyan);}.mega-title.g{color:var(--green);}.mega-title.p{color:var(--purple);}
 .mega-title.o{color:var(--orange);}
-.mega-desc{color:var(--mid);font-size:13px;margin-top:6px;position:relative;max-width:700px;}
+.mega-desc{color:var(--mid);font-size:14px;margin-top:6px;position:relative;max-width:700px;}
 .mega-line{height:2px;margin-top:14px;border-radius:2px;position:relative;}
 .mega-line.c{background:linear-gradient(to right,var(--cyan),transparent);}
 .mega-line.g{background:linear-gradient(to right,var(--green),transparent);}
@@ -70,7 +59,7 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
 .sd-n.g{background:linear-gradient(135deg,var(--green),#059669);}
 .sd-n.p{background:linear-gradient(135deg,var(--purple),#7C3AED);}
 .sd-n.o{background:linear-gradient(135deg,var(--orange),#D97706);}
-.sd-t{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1.5px;}
+.sd-t{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1.5px;}
 .sd-t.c{color:var(--cyan);}.sd-t.g{color:var(--green);}.sd-t.p{color:var(--purple);}
 .sd-t.o{color:var(--orange);}
 .sd-l{flex:1;height:1px;opacity:.4;}
@@ -84,17 +73,17 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
 .g4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
 .dc{background:var(--card);border-radius:12px;padding:20px;border:1px solid rgba(255,255,255,.05);transition:transform .2s,box-shadow .2s;}
 .dc:hover{transform:translateY(-2px);box-shadow:0 4px 20px rgba(0,212,255,.08);}
-.dc-h{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.06);}
+.dc-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.06);}
 .bar{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
 .bar:last-child{margin-bottom:0;}
-.bl{width:160px;font-size:11px;color:var(--mid);text-align:right;flex-shrink:0;white-space:normal;line-height:1.3;word-break:break-word;}
+.bl{width:160px;font-size:12px;color:var(--mid);text-align:right;flex-shrink:0;white-space:normal;line-height:1.3;word-break:break-word;}
 .bt{flex:1;height:18px;background:var(--bar-bg);border-radius:4px;overflow:visible;flex-shrink:1;min-width:40px;}
 .bf{height:100%;border-radius:4px;width:0;transition:width 1.2s cubic-bezier(.22,.61,.36,1);}
 .bf.c{background:linear-gradient(90deg,var(--cyan),var(--blue));}
 .bf.g{background:linear-gradient(90deg,var(--green),#059669);}
 .bf.p{background:linear-gradient(90deg,var(--purple),#7C3AED);}
 .bf.o{background:linear-gradient(90deg,var(--orange),#D97706);}
-.bp{min-width:52px;font-size:11px;font-weight:700;color:var(--white);flex-shrink:0;font-family:'JetBrains Mono',monospace;white-space:normal;line-height:1.3;}
+.bp{min-width:52px;font-size:12px;font-weight:700;color:var(--white);flex-shrink:0;font-family:'JetBrains Mono',monospace;white-space:normal;line-height:1.3;}
 .hl{border-radius:12px;padding:22px 14px;text-align:center;transition:transform .25s;border:1px solid rgba(255,255,255,.05);position:relative;overflow:hidden;}
 .hl::before{content:'';position:absolute;inset:0;opacity:.08;background:radial-gradient(circle at 50% 0%,currentColor,transparent 70%);}
 .hl:hover{transform:translateY(-3px);}
@@ -102,9 +91,9 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
 .hl.g{background:linear-gradient(135deg,rgba(16,185,129,.12),rgba(5,150,105,.08));border-color:rgba(16,185,129,.2);color:var(--green);}
 .hl.p{background:linear-gradient(135deg,rgba(139,92,246,.12),rgba(124,58,237,.08));border-color:rgba(139,92,246,.2);color:var(--purple);}
 .hl.o{background:linear-gradient(135deg,rgba(245,158,11,.12),rgba(217,119,6,.08));border-color:rgba(245,158,11,.2);color:var(--orange);}
-.hl-v{font-family:'Bebas Neue',sans-serif;font-size:42px;line-height:1;}
-.hl-l{font-size:10px;color:var(--mid);text-transform:uppercase;letter-spacing:.5px;margin-top:6px;line-height:1.4;}
-.ct{width:100%;border-collapse:collapse;font-size:11px;}
+.hl-v{font-family:'Bebas Neue',sans-serif;font-size:46px;line-height:1;}
+.hl-l{font-size:11px;color:var(--mid);text-transform:uppercase;letter-spacing:.5px;margin-top:6px;line-height:1.4;}
+.ct{width:100%;border-collapse:collapse;font-size:12px;}
 .ct thead tr{background:rgba(0,212,255,.04);}
 .ct th{padding:10px 12px;text-align:left;color:var(--mid);font-weight:600;font-size:10px;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.06);letter-spacing:.5px;}
 .ct td{padding:8px 12px;color:var(--mid);border-bottom:1px solid rgba(255,255,255,.03);}
@@ -123,11 +112,11 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
 .ins-card.c-border{border-left:4px solid var(--cyan);}
 .ins-card.p-border{border-left:4px solid var(--purple);}
 .ins-card.o-border{border-left:4px solid var(--orange);}
-.ins-card h4{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1px;margin-bottom:12px;}
+.ins-card h4{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;margin-bottom:12px;}
 .ins-card h4.c{color:var(--cyan);}
 .ins-card h4.p{color:var(--purple);}
 .ins-card h4.o{color:var(--orange);}
-.ins-card p{font-size:12px;color:var(--mid);line-height:1.8;margin-bottom:10px;}
+.ins-card p{font-size:13px;color:var(--mid);line-height:1.8;margin-bottom:10px;}
 .ins-card p:last-child{margin-bottom:0;}
 .ins-card strong{color:var(--white);font-weight:600;}
 .ins-card .ins-tag{display:inline-block;padding:2px 8px;border-radius:6px;font-size:10px;font-weight:700;font-family:'JetBrains Mono',monospace;margin-right:4px;}
@@ -139,18 +128,77 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
 .ins-mini.c-top{border-top-color:var(--cyan);}
 .ins-mini.p-top{border-top-color:var(--purple);}
 .ins-mini.o-top{border-top-color:var(--orange);}
-.ins-mini h5{font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;margin-bottom:8px;}
+.ins-mini h5{font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:1px;margin-bottom:8px;}
 .ins-mini h5.c{color:var(--cyan);}
 .ins-mini h5.p{color:var(--purple);}
 .ins-mini h5.o{color:var(--orange);}
-.ins-mini p{font-size:11px;color:var(--mid);line-height:1.7;}
+.ins-mini p{font-size:12px;color:var(--mid);line-height:1.7;}
 .ins-mini strong{color:var(--white);}
 
 
-.sd-desc{padding:0 24px 8px;font-size:11px;color:var(--mid);line-height:1.6;max-width:800px;opacity:.7;margin-top:-4px;}
-.dc-desc{font-size:10px;color:var(--mid);line-height:1.5;margin-top:-6px;margin-bottom:12px;opacity:.7;font-style:italic;}
+.sd-desc{padding:0 24px 8px;font-size:12px;color:var(--mid);line-height:1.6;max-width:800px;opacity:.7;margin-top:-4px;}
+.dc-desc{font-size:11px;color:var(--mid);line-height:1.5;margin-top:-6px;margin-bottom:12px;opacity:.7;font-style:italic;}
+
+.toolbar{position:sticky;top:0;z-index:999;width:100%;padding:10px 28px;display:flex;justify-content:flex-end;align-items:center;gap:10px;background:rgba(11,17,32,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,212,255,.1);}
+.toolbar-brand{font-family:'Space Grotesk',sans-serif;font-size:11px;font-weight:700;color:var(--cyan);letter-spacing:1.5px;text-transform:uppercase;margin-right:auto;opacity:.7;}
+.theme-b{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);color:var(--mid);font-family:'Space Grotesk',sans-serif;font-size:11px;font-weight:600;letter-spacing:.5px;padding:8px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.1);cursor:pointer;transition:all .2s;}
+.theme-b:hover{background:rgba(255,255,255,.15);color:var(--white);}
+
+/* LIGHT MODE */
+body.light{background:#F1F5F9;color:#1E293B;}
+body.light .toolbar{background:rgba(241,245,249,.95);border-bottom:1px solid rgba(0,0,0,.08);}
+body.light .toolbar-brand{color:#0A6EFF;}
+body.light .theme-b{background:rgba(0,0,0,.06);color:#475569;border-color:rgba(0,0,0,.1);}
+body.light .hero{background:linear-gradient(135deg,#E2E8F0 0%,#F1F5F9 40%,#EDE9FE 100%);}
+body.light .hero-grid{background-image:linear-gradient(rgba(10,110,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(10,110,255,.06) 1px,transparent 1px);}
+body.light .hero-orb{opacity:.15;}
+body.light .ho1{background:var(--blue);}body.light .ho2{background:var(--cyan);}body.light .ho3{background:var(--purple);}
+body.light .hero-t{color:#1E293B;}
+body.light .hero-t span{background:linear-gradient(135deg,var(--blue),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+body.light .hero-badge{background:rgba(10,110,255,.1);border-color:rgba(10,110,255,.3);color:var(--blue);}
+body.light .hero-sub{color:#475569;}
+body.light .strip{background:#FFFFFF;border-top:1px solid rgba(0,0,0,.06);}
+body.light .strip-i{border-right-color:rgba(0,0,0,.06);}
+body.light .strip-v{text-shadow:none;}
+body.light .exec-summary{background:#FFFFFF!important;border-color:rgba(0,0,0,.08)!important;box-shadow:0 1px 4px rgba(0,0,0,.06);}
+body.light .exec-summary *{color:#475569!important;}
+body.light .exec-summary strong{color:#1E293B!important;}
+body.light .exec-summary div[style*="font-size:22px"]{color:#1E293B!important;}
+body.light .mega{background:rgba(0,0,0,.02);}
+body.light .mega::before{opacity:.03;}
+body.light .mega-num{color:#E2E8F0;}
+body.light .mega-line{opacity:.6;}
+body.light .dc{background:#FFFFFF;border-color:rgba(0,0,0,.08);}
+body.light .dc:hover{box-shadow:0 4px 20px rgba(0,0,0,.08);}
+body.light .dc-h{border-bottom-color:rgba(0,0,0,.08);}
+body.light .hl{border-color:rgba(0,0,0,.08);}
+body.light .hl.c{background:linear-gradient(135deg,rgba(0,212,255,.1),rgba(10,110,255,.06));border-color:rgba(0,212,255,.15);}
+body.light .hl.o{background:linear-gradient(135deg,rgba(245,158,11,.1),rgba(217,119,6,.06));border-color:rgba(245,158,11,.15);}
+body.light .hl.p{background:linear-gradient(135deg,rgba(139,92,246,.1),rgba(124,58,237,.06));border-color:rgba(139,92,246,.15);}
+body.light .hl-v{filter:brightness(0.85);}
+body.light .hl-l{color:#64748B;}
+body.light .bl{color:#64748B;}
+body.light .bp{color:#1E293B;}
+body.light .bt{background:#E2E8F0!important;}
+body.light .sd-n{color:white;}
+body.light .sd-l{opacity:.2;}
+body.light .sd-desc{color:#64748B;}
+body.light .dc-desc{color:#64748B;}
+body.light .mega-desc{color:#64748B;}
+body.light .ins-card{background:#FFFFFF;border-color:rgba(0,0,0,.06);}
+body.light .ins-card p{color:#475569;}
+body.light .ins-card strong{color:#1E293B;}
+body.light .ins-mini{background:#FFFFFF;border-color:rgba(0,0,0,.06);}
+body.light .ins-mini p{color:#475569;}
+body.light .ins-mini strong{color:#1E293B;}
+body.light .ct td{color:#475569;}
+body.light .ct td:first-child{color:#1E293B;}
+body.light .ct thead tr{background:rgba(0,0,0,.03);}
+body.light .ct th{border-bottom-color:rgba(0,0,0,.08);color:#64748B;}
+body.light .footer{background:#E2E8F0;color:rgba(71,85,105,.6);border-top-color:rgba(0,0,0,.06);}
+
 .footer{background:#080d19;color:rgba(148,163,184,.4);text-align:center;padding:20px;font-size:10px;letter-spacing:.5px;border-top:1px solid rgba(0,212,255,.08);margin-top:20px;}
-.pdf-w{width:100%;padding:16px 28px 0;display:flex;justify-content:flex-end;gap:10px;background:var(--dark);}
+
 .pdf-b{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--cyan),var(--blue));color:var(--dark);font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:10px 20px;border-radius:8px;border:none;cursor:pointer;box-shadow:0 4px 16px rgba(0,212,255,.3);transition:all .2s;}
 .pdf-b:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,212,255,.4);}
 .ppt-b{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--orange),#D97706);color:var(--dark);font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:10px 20px;border-radius:8px;border:none;cursor:pointer;box-shadow:0 4px 16px rgba(245,158,11,.3);transition:all .2s;}
@@ -160,7 +208,7 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
   @page{size:A4;margin:18mm 14mm 18mm 14mm;}
   body{background:#0B1120!important;color:var(--white)!important;font-size:11px!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;}
   *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;}
-  .pdf-w{display:none!important;}
+  .toolbar{display:none!important;}
 
   /* === COVER PAGE: hero + strip + summary all on page 1 === */
   .hero,.strip,.exec-summary{page-break-inside:avoid!important;break-inside:avoid!important;}
@@ -228,7 +276,66 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
   .ins-mini p{font-size:10px!important;line-height:1.6!important;}
 
   /* === FOOTER === */
-  .footer{padding:14px!important;font-size:9px!important;page-break-before:auto;}
+  
+.toolbar{position:sticky;top:0;z-index:999;width:100%;padding:10px 28px;display:flex;justify-content:flex-end;align-items:center;gap:10px;background:rgba(11,17,32,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,212,255,.1);}
+.toolbar-brand{font-family:'Space Grotesk',sans-serif;font-size:11px;font-weight:700;color:var(--cyan);letter-spacing:1.5px;text-transform:uppercase;margin-right:auto;opacity:.7;}
+.theme-b{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);color:var(--mid);font-family:'Space Grotesk',sans-serif;font-size:11px;font-weight:600;letter-spacing:.5px;padding:8px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.1);cursor:pointer;transition:all .2s;}
+.theme-b:hover{background:rgba(255,255,255,.15);color:var(--white);}
+
+/* LIGHT MODE */
+body.light{background:#F1F5F9;color:#1E293B;}
+body.light .toolbar{background:rgba(241,245,249,.95);border-bottom:1px solid rgba(0,0,0,.08);}
+body.light .toolbar-brand{color:#0A6EFF;}
+body.light .theme-b{background:rgba(0,0,0,.06);color:#475569;border-color:rgba(0,0,0,.1);}
+body.light .hero{background:linear-gradient(135deg,#E2E8F0 0%,#F1F5F9 40%,#EDE9FE 100%);}
+body.light .hero-grid{background-image:linear-gradient(rgba(10,110,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(10,110,255,.06) 1px,transparent 1px);}
+body.light .hero-orb{opacity:.15;}
+body.light .ho1{background:var(--blue);}body.light .ho2{background:var(--cyan);}body.light .ho3{background:var(--purple);}
+body.light .hero-t{color:#1E293B;}
+body.light .hero-t span{background:linear-gradient(135deg,var(--blue),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+body.light .hero-badge{background:rgba(10,110,255,.1);border-color:rgba(10,110,255,.3);color:var(--blue);}
+body.light .hero-sub{color:#475569;}
+body.light .strip{background:#FFFFFF;border-top:1px solid rgba(0,0,0,.06);}
+body.light .strip-i{border-right-color:rgba(0,0,0,.06);}
+body.light .strip-v{text-shadow:none;}
+body.light .exec-summary{background:#FFFFFF!important;border-color:rgba(0,0,0,.08)!important;box-shadow:0 1px 4px rgba(0,0,0,.06);}
+body.light .exec-summary *{color:#475569!important;}
+body.light .exec-summary strong{color:#1E293B!important;}
+body.light .exec-summary div[style*="font-size:22px"]{color:#1E293B!important;}
+body.light .mega{background:rgba(0,0,0,.02);}
+body.light .mega::before{opacity:.03;}
+body.light .mega-num{color:#E2E8F0;}
+body.light .mega-line{opacity:.6;}
+body.light .dc{background:#FFFFFF;border-color:rgba(0,0,0,.08);}
+body.light .dc:hover{box-shadow:0 4px 20px rgba(0,0,0,.08);}
+body.light .dc-h{border-bottom-color:rgba(0,0,0,.08);}
+body.light .hl{border-color:rgba(0,0,0,.08);}
+body.light .hl.c{background:linear-gradient(135deg,rgba(0,212,255,.1),rgba(10,110,255,.06));border-color:rgba(0,212,255,.15);}
+body.light .hl.o{background:linear-gradient(135deg,rgba(245,158,11,.1),rgba(217,119,6,.06));border-color:rgba(245,158,11,.15);}
+body.light .hl.p{background:linear-gradient(135deg,rgba(139,92,246,.1),rgba(124,58,237,.06));border-color:rgba(139,92,246,.15);}
+body.light .hl-v{filter:brightness(0.85);}
+body.light .hl-l{color:#64748B;}
+body.light .bl{color:#64748B;}
+body.light .bp{color:#1E293B;}
+body.light .bt{background:#E2E8F0!important;}
+body.light .sd-n{color:white;}
+body.light .sd-l{opacity:.2;}
+body.light .sd-desc{color:#64748B;}
+body.light .dc-desc{color:#64748B;}
+body.light .mega-desc{color:#64748B;}
+body.light .ins-card{background:#FFFFFF;border-color:rgba(0,0,0,.06);}
+body.light .ins-card p{color:#475569;}
+body.light .ins-card strong{color:#1E293B;}
+body.light .ins-mini{background:#FFFFFF;border-color:rgba(0,0,0,.06);}
+body.light .ins-mini p{color:#475569;}
+body.light .ins-mini strong{color:#1E293B;}
+body.light .ct td{color:#475569;}
+body.light .ct td:first-child{color:#1E293B;}
+body.light .ct thead tr{background:rgba(0,0,0,.03);}
+body.light .ct th{border-bottom-color:rgba(0,0,0,.08);color:#64748B;}
+body.light .footer{background:#E2E8F0;color:rgba(71,85,105,.6);border-top-color:rgba(0,0,0,.06);}
+
+.footer{padding:14px!important;font-size:9px!important;page-break-before:auto;}
 
   /* === PAGE NUMBERS via CSS counter === */
   body{counter-reset:page-num;}
@@ -251,12 +358,14 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
     font-family:'Space Grotesk',sans-serif;
   }
 }
-@media(max-width:768px){.hero-c{padding:32px 20px 28px;min-height:260px;}.hero-t{font-size:30px;}.strip{flex-wrap:wrap;}.strip-i{flex:1 1 33%;padding:12px 8px;}.strip-v{font-size:20px;}.g2,.g3,.g4,.ins-grid2{grid-template-columns:1fr!important;}.pad,.ins-wrap{padding:0 16px 10px;}.bl{width:110px;font-size:10px;}.mega{padding:24px 16px 16px;}.mega-title{font-size:24px;}.mega-num{display:none;}.sd{padding:16px 16px 8px;}}
+@media(max-width:768px){.toolbar{padding:8px 12px;gap:6px;flex-wrap:wrap;}.toolbar-brand{width:100%;margin-bottom:4px;font-size:10px;}.theme-b,.ppt-b,.pdf-b{font-size:10px;padding:6px 10px;}.hero-c{padding:32px 20px 28px;min-height:260px;}.hero-t{font-size:30px;}.strip{flex-wrap:wrap;}.strip-i{flex:1 1 33%;padding:12px 8px;}.strip-v{font-size:20px;}.g2,.g3,.g4,.ins-grid2{grid-template-columns:1fr!important;}.pad,.ins-wrap{padding:0 16px 10px;}.bl{width:110px;font-size:10px;}.mega{padding:24px 16px 16px;}.mega-title{font-size:24px;}.mega-num{display:none;}.sd{padding:16px 16px 8px;}}
 </style>
 </head>
 <body>
 
-<div class="pdf-w">
+<div class="toolbar">
+  <div class="toolbar-brand">Terra & Vivo Ads · Varejo</div>
+  <button class="theme-b" onclick="toggleTheme()" id="themeBtn">☀️ Light Mode</button>
   <button class="ppt-b" onclick="exportPPT()">📊 Exportar PPT</button>
   <button class="pdf-b" onclick="window.print()">📄 Exportar PDF</button>
 </div>
@@ -693,10 +802,102 @@ body{font-family:'Space Grotesk',sans-serif;background:var(--dark);color:var(--w
 <div class="ins-mini p-top"><h5 class="p">Drogaria SP com Reach Alto</h5><p>Drogaria São Paulo alcança <strong>10,4% composição</strong> (vs 8,9% internet) com reach de <strong>21,6%</strong>. Drogaria Pacheco também sobre-indexa (6,4% vs 5,5%). A base Vivo tem afinidade com redes de farmácia regionais urbanas.</p></div>
 </div>
 
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  SEÇÃO ESPECIAL — DATAS SAZONAIS DO VAREJO                -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+
+<div class="mega" style="background:linear-gradient(135deg,rgba(236,72,153,.08),rgba(139,92,246,.04));">
+  <div class="mega-num">📅</div>
+  <div class="mega-badge" style="background:rgba(236,72,153,.15);border:1px solid rgba(236,72,153,.4);color:var(--pink);">🎁 Seção Especial</div>
+  <div class="mega-title" style="color:var(--pink);">Datas Sazonais do Varejo × Terra & Vivo</div>
+  <div class="mega-desc">Por que investir no Terra e na Vivo nas principais datas comemorativas do 1º semestre: Dia da Mulher, Mês do Consumidor, Dia das Mães e Dia dos Namorados</div>
+  <div class="mega-line" style="background:linear-gradient(to right,var(--pink),transparent);"></div>
+</div>
+
+<div class="sd"><div class="sd-n" style="background:linear-gradient(135deg,var(--pink),#DB2777);">📅</div><div class="sd-t" style="color:var(--pink);">Terra e Vivo: Os Canais que Alcançam Quem Decide as Compras do Lar</div><div class="sd-l" style="background:linear-gradient(to right,rgba(236,72,153,.3),transparent);"></div></div>
+<div class="ins-wrap">
+<div class="ins-card" style="border-left:4px solid var(--pink);">
+<h4 style="color:var(--pink);">O 1º Semestre é o Coração do Varejo — e o Terra + Vivo Cobrem o Funil Inteiro</h4>
+<p>As datas sazonais do 1º semestre — <strong>Dia da Mulher (8/Mar)</strong>, <strong>Mês do Consumidor (Mar)</strong>, <strong>Dia das Mães (Mai)</strong> e <strong>Dia dos Namorados (12/Jun)</strong> — concentram os maiores picos de venda do varejo brasileiro antes da Black Friday. Os dados Comscore mostram que o <strong>Terra e a Vivo juntos alcançam 83,5 MM de consumidores</strong> — e o perfil dessas audiências é cirurgicamente alinhado com o público-alvo dessas datas.</p>
+<p><strong>O diferencial competitivo:</strong> No Terra, o <strong>shopper feminino representa 41,4% da audiência</strong> (vs 37% da internet), com reach de <strong>59,8%</strong> — ou seja, quase 6 em cada 10 mulheres responsáveis pelas compras do lar estão no Terra. Na Vivo, o público feminino é <strong>43,5% da base</strong> com reach de <strong>21,7%</strong>. Combinados, Terra + Vivo alcançam <strong>35 MM de shoppers femininas</strong> — a maior concentração de decisoras de compra do varejo digital brasileiro.</p>
+<p><strong>O consumidor sazonal é o consumidor de valor:</strong> <strong>91% pagam mais por higiene de qualidade</strong>, <strong>86% por qualidade em geral</strong> e <strong>64% esperam promoções</strong>. Isso significa que datas comemorativas são o momento perfeito para ativar esse público — a confluência de intenção de presente + sensibilidade a oferta gera picos de conversão. O Terra captura na consideração (82% pesquisam antes), a Vivo converte no mobile (61% perdidos sem celular).</p>
+</div>
+</div>
+
+<div class="sd"><div class="sd-n" style="background:linear-gradient(135deg,var(--pink),#DB2777);">📊</div><div class="sd-t" style="color:var(--pink);">Dados da Base: O Perfil Sazonal nos Canais</div><div class="sd-l" style="background:linear-gradient(to right,rgba(236,72,153,.3),transparent);"></div></div>
+<div class="pad g4">
+<div class="hl" style="background:linear-gradient(135deg,rgba(236,72,153,.12),rgba(139,92,246,.08));border-color:rgba(236,72,153,.2);color:var(--pink);"><div class="hl-v">25,7 MM</div><div class="hl-l">Shopper Feminina no Terra (R 59,8%)</div></div>
+<div class="hl" style="background:linear-gradient(135deg,rgba(236,72,153,.12),rgba(139,92,246,.08));border-color:rgba(236,72,153,.2);color:var(--pink);"><div class="hl-v">9,3 MM</div><div class="hl-l">Shopper Feminina na Vivo (R 21,7%)</div></div>
+<div class="hl" style="background:linear-gradient(135deg,rgba(236,72,153,.12),rgba(139,92,246,.08));border-color:rgba(236,72,153,.2);color:var(--pink);"><div class="hl-v">86,2 MM</div><div class="hl-l">Usam perfumes/fragrâncias (74,3%)</div></div>
+<div class="hl" style="background:linear-gradient(135deg,rgba(236,72,153,.12),rgba(139,92,246,.08));border-color:rgba(236,72,153,.2);color:var(--pink);"><div class="hl-v">34,3 MM</div><div class="hl-l">Compram via venda direta (29,6%)</div></div>
+</div>
+<div class="pad g2">
+<div class="dc"><div class="dc-h" style="color:var(--pink);">💄 Beleza & Cosméticos — Audiência Internet</div>
+<div class="dc-desc">Categorias que lideram vendas no Dia da Mulher, Dia das Mães e Dia dos Namorados. Dados de uso nos últimos 12 meses.</div>
+<div class="bar"><div class="bl">Desodorantes</div><div class="bt"><div class="bf pk" style="width:79%"></div></div><div class="bp">92,2 MM · 79,4%</div></div>
+<div class="bar"><div class="bl">Perfumes / Fragrâncias</div><div class="bt"><div class="bf pk" style="width:74%"></div></div><div class="bp">86,2 MM · 74,3%</div></div>
+<div class="bar"><div class="bl">Condicionador capilar</div><div class="bt"><div class="bf pk" style="width:71%"></div></div><div class="bp">81,9 MM · 70,6%</div></div>
+<div class="bar"><div class="bl">Creme corporal</div><div class="bt"><div class="bf pk" style="width:54%"></div></div><div class="bp">62,3 MM · 53,7%</div></div>
+<div class="bar"><div class="bl">Protetor solar</div><div class="bt"><div class="bf pk" style="width:49%"></div></div><div class="bp">56,4 MM · 48,6%</div></div>
+<div class="bar"><div class="bl">Creme facial</div><div class="bt"><div class="bf pk" style="width:39%"></div></div><div class="bp">45,3 MM · 39,0%</div></div>
+<div class="bar"><div class="bl">Limpeza facial</div><div class="bt"><div class="bf pk" style="width:32%"></div></div><div class="bp">36,9 MM · 31,8%</div></div>
+<div class="bar"><div class="bl">Creme para mãos</div><div class="bt"><div class="bf pk" style="width:31%"></div></div><div class="bp">36,3 MM · 31,3%</div></div>
+<div class="bar"><div class="bl">Coloração capilar</div><div class="bt"><div class="bf pk" style="width:22%"></div></div><div class="bp">25,6 MM · 22,1%</div></div>
+<div class="bar"><div class="bl">Higiene íntima fem.</div><div class="bt"><div class="bf pk" style="width:20%"></div></div><div class="bp">22,9 MM · 19,7%</div></div>
+</div>
+<div class="dc"><div class="dc-h" style="color:var(--pink);">🟠🟣 Beleza — Reach Terra & Vivo</div>
+<div class="dc-desc">Reach dos canais entre consumidoras de beleza. Valores acima de 53,5% (Terra) e 18,5% (Vivo) indicam sobre-representação.</div>
+<div class="bar"><div class="bl">Perfumes — Terra</div><div class="bt"><div class="bf o" style="width:55%"></div></div><div class="bp">47,5 MM · R 55,0%</div></div>
+<div class="bar"><div class="bl">Perfumes — Vivo</div><div class="bt"><div class="bf p" style="width:19%"></div></div><div class="bp">16,6 MM · R 19,3%</div></div>
+<div class="bar"><div class="bl">Creme corporal — Terra</div><div class="bt"><div class="bf o" style="width:58%"></div></div><div class="bp">35,8 MM · R 57,6%</div></div>
+<div class="bar"><div class="bl">Creme corporal — Vivo</div><div class="bt"><div class="bf p" style="width:21%"></div></div><div class="bp">13,2 MM · R 21,1%</div></div>
+<div class="bar"><div class="bl">Coloração — Terra</div><div class="bt"><div class="bf o" style="width:61%"></div></div><div class="bp">15,6 MM · R 61,1%</div></div>
+<div class="bar"><div class="bl">Coloração — Vivo</div><div class="bt"><div class="bf p" style="width:22%"></div></div><div class="bp">5,7 MM · R 22,3%</div></div>
+<div class="bar"><div class="bl">Hig. íntima — Terra</div><div class="bt"><div class="bf o" style="width:58%"></div></div><div class="bp">13,3 MM · R 58,2%</div></div>
+<div class="bar"><div class="bl">Hig. íntima — Vivo</div><div class="bt"><div class="bf p" style="width:23%"></div></div><div class="bp">5,2 MM · R 22,5%</div></div>
+<div class="bar"><div class="bl">Protetor solar — Terra</div><div class="bt"><div class="bf o" style="width:55%"></div></div><div class="bp">31,2 MM · R 55,3%</div></div>
+<div class="bar"><div class="bl">Protetor solar — Vivo</div><div class="bt"><div class="bf p" style="width:20%"></div></div><div class="bp">11,1 MM · R 19,7%</div></div>
+</div>
+</div>
+
+<div class="pad g2">
+<div class="dc"><div class="dc-h" style="color:var(--pink);">🎁 Venda Direta & Presentes — Afinidade Sazonal</div>
+<div class="dc-desc">Venda direta de cosméticos e presentes: categorias que explodem no Dia das Mães, Dia da Mulher e Dia dos Namorados.</div>
+<div class="bar"><div class="bl">Venda direta (total)</div><div class="bt"><div class="bf pk" style="width:30%"></div></div><div class="bp">34,3 MM · 29,6% da internet</div></div>
+<div class="bar"><div class="bl">VD Terra (R 56,3%)</div><div class="bt"><div class="bf o" style="width:56%"></div></div><div class="bp">19,3 MM alcançáveis</div></div>
+<div class="bar"><div class="bl">VD Vivo (R 18,8%)</div><div class="bt"><div class="bf p" style="width:19%"></div></div><div class="bp">6,5 MM alcançáveis</div></div>
+<div class="bar"><div class="bl">Brinquedos (compradores)</div><div class="bt"><div class="bf pk" style="width:26%"></div></div><div class="bp">30,3 MM · 26,1%</div></div>
+<div class="bar"><div class="bl">Cartão crédito (possuem)</div><div class="bt"><div class="bf pk" style="width:45%"></div></div><div class="bp">52,5 MM · 45,3%</div></div>
+<div class="bar"><div class="bl">Cartão loja/super</div><div class="bt"><div class="bf pk" style="width:17%"></div></div><div class="bp">19,3 MM · 16,6%</div></div>
+</div>
+<div class="dc"><div class="dc-h" style="color:var(--pink);">🏠 Lar & Farmácia — Dia das Mães & Consumidor</div>
+<div class="dc-desc">Gasto em farmácias e compras para o lar — categorias impulsionadas pelo Mês do Consumidor e Dia das Mães.</div>
+<div class="bar"><div class="bl">Farmácia (compradores)</div><div class="bt"><div class="bf pk" style="width:55%"></div></div><div class="bp">64,0 MM · 55,1%</div></div>
+<div class="bar"><div class="bl">Gasto R$91+ farmácia</div><div class="bt"><div class="bf pk" style="width:34%"></div></div><div class="bp">38,9 MM · 33,6%</div></div>
+<div class="bar"><div class="bl">Farm. gasto R$91+ Terra</div><div class="bt"><div class="bf o" style="width:57%"></div></div><div class="bp">22,2 MM · R 57,1%</div></div>
+<div class="bar"><div class="bl">Farm. gasto R$91+ Vivo</div><div class="bt"><div class="bf p" style="width:22%"></div></div><div class="bp">8,4 MM · R 21,7%</div></div>
+<div class="bar"><div class="bl">Fast Food (consomem)</div><div class="bt"><div class="bf pk" style="width:57%"></div></div><div class="bp">65,7 MM · 56,6%</div></div>
+<div class="bar"><div class="bl">Restaurantes (frequentam)</div><div class="bt"><div class="bf pk" style="width:35%"></div></div><div class="bp">40,2 MM · 34,6%</div></div>
+</div>
+</div>
+
+<div class="sd"><div class="sd-n" style="background:linear-gradient(135deg,var(--pink),#DB2777);">🎯</div><div class="sd-t" style="color:var(--pink);">Calendário Sazonal — Por que Investir no Terra e Vivo em Cada Data</div><div class="sd-l" style="background:linear-gradient(to right,rgba(236,72,153,.3),transparent);"></div></div>
+<div class="ins-grid2">
+<div class="ins-mini" style="border-top-color:var(--pink);"><h5 style="color:var(--pink);">👩 Dia da Mulher (8 de Março)</h5><p>O Terra alcança <strong>59,8% das shoppers femininas</strong> (25,7 MM) — a maior concentração de decisoras do varejo digital. Com <strong>74,3% usando perfumes/fragrâncias</strong> e <strong>61,1% de reach em coloração capilar</strong>, o Terra é o canal editorial perfeito para campanhas de beleza e autocuidado. Na Vivo, <strong>43,5% da base é feminina</strong> com reach de 21,7% — ideal para push mobile com ofertas de beleza e cosméticos.</p></div>
+<div class="ins-mini" style="border-top-color:var(--pink);"><h5 style="color:var(--pink);">🛍️ Mês do Consumidor (Março)</h5><p><strong>74% buscam menor preço</strong> e <strong>64% esperam promoções</strong> — o Mês do Consumidor é quando esse perfil price-sensitive fica mais ativável. O Terra com <strong>reach 55,6% em quem acha marcas conhecidas melhores</strong> e a Vivo com <strong>70% da base esperando promoção</strong> formam o combo ideal para campanhas de desconto, cupons e cashback cross-categoria.</p></div>
+<div class="ins-mini" style="border-top-color:var(--pink);"><h5 style="color:var(--pink);">💐 Dia das Mães (2º Domingo de Maio)</h5><p>A maior data do varejo no 1º semestre. O Terra alcança <strong>57,6% dos usuários de creme corporal</strong>, <strong>55% de perfumes</strong> e <strong>56,3% dos compradores de venda direta</strong>. Na base Terra, <strong>70% dos shoppers 65-75 anos</strong> estão presentes (filhos comprando para mães). Vivo com <strong>reach 22,5% em higiene íntima</strong> e <strong>21,1% em cremes</strong> complementa com conversão mobile. Farmácias (gasto R$91+) têm reach Terra de <strong>57,1%</strong> — hub de presentes de Dia das Mães.</p></div>
+<div class="ins-mini" style="border-top-color:var(--pink);"><h5 style="color:var(--pink);">💝 Dia dos Namorados (12 de Junho)</h5><p>Perfumes, moda e restaurantes são as categorias-chave. <strong>86,2 MM usam fragrâncias</strong> (Terra R 55%, Vivo R 19,3%) e <strong>40,2 MM frequentam restaurantes</strong>. Com <strong>78% fiéis à marca favorita</strong> mas <strong>63% trocando por promoção</strong>, campanhas de "presente + desconto" convertem. O Terra posiciona a marca como opção de presente ideal via conteúdo editorial. A Vivo ativa com push + cupom para compra de última hora.</p></div>
+<div class="ins-mini" style="border-top-color:var(--orange);"><h5 style="color:var(--orange);">🟠 Terra: Autoridade Editorial em Datas Sazonais</h5><p>O Terra se posiciona como <strong>guia de presentes</strong> para cada data: "Melhores presentes Dia das Mães", "O que dar no Dia dos Namorados", "Ofertas do Mês do Consumidor". Com <strong>82% pesquisando antes de comprar</strong> e <strong>reach 55-61% em beleza</strong>, o native content sazonal do Terra influencia diretamente a decisão de compra. <strong>Pacotes editoriais temáticos por data</strong> com CTA para e-commerce são o formato ideal.</p></div>
+<div class="ins-mini" style="border-top-color:var(--purple);"><h5 style="color:var(--purple);">🟣 Vivo: Conversão Mobile em Datas-Chave</h5><p>Em datas sazonais, o timing é tudo. A Vivo entrega <strong>push + SMS contextual</strong> nos dias que antecedem cada data, ativando a base com <strong>ofertas de última hora, cashback e parcelamento</strong>. Com <strong>44% preferindo parcelar</strong> e <strong>70% esperando promoção</strong>, a Vivo é o canal de <strong>conversão imediata</strong> — especialmente para compradores de última hora que representam parcela significativa das vendas sazonais.</p></div>
+<div class="ins-mini" style="border-top-color:var(--green);"><h5 style="color:var(--green);">🏆 Terra + Vivo = Cobertura Total no Calendário</h5><p>Investir no Terra + Vivo nas datas sazonais garante <strong>83 MM de touchpoints</strong> com o funil completo: o Terra gera <strong>awareness e desejo</strong> semanas antes da data com guias e conteúdo editorial. A Vivo fecha a <strong>conversão na última milha</strong> com push, cupom e oferta contextual. <strong>Nenhum outro combo de canais entrega decisoras femininas (35 MM)</strong>, sensibilidade a promoção (64%) e propensão a parcelamento (44%) com essa escala e precisão.</p></div>
+<div class="ins-mini" style="border-top-color:var(--green);"><h5 style="color:var(--green);">📊 Dados para a Proposta Sazonal</h5><p>Números Comscore para toda proposta de datas sazonais: <strong>25,7 MM shoppers femininas no Terra (R 59,8%) · 9,3 MM na Vivo (R 21,7%) · 86 MM usam fragrâncias · 62 MM usam cremes · 34,3 MM compram venda direta · 64 MM compram em farmácias · Terra R 57,6% cremes · Terra R 61,1% coloração · Vivo R 22,5% higiene íntima · 44% parcelam · 70% esperam promoção</strong>.</p></div>
+</div>
+
 <div class="footer">
   <div style="margin-bottom:8px;font-size:11px;color:rgba(148,163,184,.6);letter-spacing:1px;text-transform:uppercase;font-weight:600;">Terra & Vivo Ads · Audience Intelligence</div>
   Fonte: Comscore Plan Metrix Multi-Platform · Fevereiro 2025 · Brasil · Home & Work<br>
-  Segmento: Varejo — Seções 1 (Internet Geral), 2 (Terra) e 3 (Vivo Ads)<br>
+  Segmento: Varejo — Seções 1 (Internet Geral), 2 (Terra), 3 (Vivo Ads) e Seção Especial (Datas Sazonais)<br>
   <span style="margin-top:6px;display:inline-block;opacity:.6;">Material confidencial para uso interno comercial e projetos. Dados sujeitos à política de uso Comscore.</span>
 </div>
 
@@ -711,6 +912,12 @@ document.addEventListener('DOMContentLoaded',()=>{
   },{threshold:0.1});
   document.querySelectorAll('.dc').forEach(c=>obs.observe(c));
 });
+
+function toggleTheme(){
+  const body=document.body,btn=document.getElementById("themeBtn");
+  body.classList.toggle("light");
+  btn.textContent=body.classList.contains("light")?"🌙 Dark Mode":"☀️ Light Mode";
+}
 
 function exportPPT(){
   const pptx = new PptxGenJS();
@@ -1105,8 +1312,4 @@ function exportPPT(){
 }
 </script>
 </body>
-</html>
-    
-  </body>
-  
 </html>
